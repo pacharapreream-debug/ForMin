@@ -1,0 +1,443 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Mali', sans-serif;
+  background: linear-gradient(135deg, #fff0f5, #fff9ef);
+  color: #80566a;
+  min-height: 100vh;
+  padding: 25px 15px;
+}
+
+.page-header {
+  text-align: center;
+  margin: 25px auto 35px;
+}
+
+.page-header h1 {
+  color: #c95f82;
+  font-size: 30px;
+}
+
+.page-header p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 12px;
+  text-decoration: none;
+  color: #c95f82;
+  background: white;
+  padding: 9px 18px;
+  border-radius: 25px;
+}
+
+.vinyl-section,
+.wish-section {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 30px 20px;
+  text-align: center;
+  background: #fffdfb;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #e98ca833;
+}
+
+h2 {
+  color: #c95f82;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #ad8293;
+}
+
+/* VINYL PLAYER */
+
+.record-area {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.vinyl {
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(
+      circle,
+      #29232b 0px,
+      #29232b 3px,
+      #403640 4px,
+      #29232b 6px
+    );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 25px #0003;
+}
+
+.vinyl-center {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #e98ca8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid #fff0f5;
+  color: white;
+  font-size: 25px;
+}
+
+.vinyl.playing {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+#song-title {
+  color: #c95f82;
+  margin-top: 15px;
+}
+
+#song-number {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.music-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin: 20px 0;
+}
+
+.music-controls button {
+  border: none;
+  background: #ffe5ed;
+  color: #c95f82;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.music-controls .play-btn {
+  background: #e98ca8;
+  color: white;
+  width: 55px;
+  height: 55px;
+  font-size: 21px;
+}
+
+.progress-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+}
+
+#progress {
+  flex: 1;
+  accent-color: #e98ca8;
+  cursor: pointer;
+}
+
+/* WISH SECTION */
+
+.sky {
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  margin-top: 20px;
+  border-radius: 20px;
+  background: linear-gradient(160deg, #302d52, #65527c, #bd829c);
+  padding: 25px 15px;
+}
+
+.moon {
+  color: #fff2c8;
+  font-size: 42px;
+  position: absolute;
+  top: 15px;
+  right: 25px;
+}
+
+.wish-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 75px;
+  color: white;
+}
+
+.wish-content p {
+  margin-bottom: 15px;
+}
+
+#wish-input {
+  width: 100%;
+  min-height: 90px;
+  border: none;
+  outline: none;
+  resize: vertical;
+  padding: 13px;
+  border-radius: 12px;
+  font-family: inherit;
+  background: #ffffffed;
+}
+
+.wish-btn {
+  border: none;
+  background: #f3a8c1;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-family: inherit;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.wish-btn:hover {
+  transform: scale(1.06);
+  background: #e98ca8;
+}
+
+#wish-result {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #ffe4ef;
+  overflow-wrap: anywhere;
+}
+
+/* SHOOTING STAR */
+
+.shooting-star {
+  position: absolute;
+  z-index: 1;
+  top: 40px;
+  left: -100px;
+  width: 90px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #fff, #ffe6a8);
+  box-shadow: 0 0 12px #fff;
+  transform: rotate(-25deg);
+  animation: shoot 1.2s ease-out forwards;
+}
+
+@keyframes shoot {
+  0% {
+    left: -100px;
+    top: 80px;
+    opacity: 1;
+  }
+  100% {
+    left: 110%;
+    top: 220px;
+    opacity: 0;
+  }
+}
+
+footer {
+  text-align: center;
+  margin: 35px 0 15px;
+  color: #c98ba2;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .page-header h1 {
+    font-size: 24px;
+  }
+
+  .vinyl {
+    width: 175px;
+    height: 175px;
+  }
+
+  .vinyl-section,
+  .wish-section {
+    padding: 25px 15px;
+  }
+}
+
+
+
+/* คำอธิษฐานลอยขึ้นฟ้า */
+.floating-wish {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  bottom: 15px;
+  width: 85%;
+  transform: translateX(-50%);
+  color: #fff4d6;
+  font-size: 17px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  text-shadow:
+    0 0 8px #fff,
+    0 0 18px #f8b9df,
+    0 0 30px #e9a4ff;
+  animation: wish-fly 6s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes wish-fly {
+  0% {
+    bottom: 15px;
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.7);
+  }
+
+  15% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    bottom: 110%;
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.85);
+  }
+}
+
+/* ประกายดาว */
+.wish-sparkle {
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
+  color: #fff2b8;
+  font-size: 20px;
+  animation: sparkle 2s ease-out forwards;
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(0deg);
+  }
+
+  40% {
+    opacity: 1;
+    transform: scale(1.5) rotate(90deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0) rotate(180deg);
+  }
+}
+
+#wish-result {
+  position: relative;
+  z-index: 6;
+}
+
+
+
+
+#star-container {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.sky {
+  position: relative;
+  overflow: hidden;
+}
+
+.wish-content {
+  position: relative;
+  z-index: 2;
+}
+
+.floating-wish {
+  position: absolute;
+  z-index: 6;
+  left: 50%;
+  bottom: 10px;
+  width: 85%;
+  color: #fff4d6;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  text-shadow: 0 0 8px white, 0 0 20px #ff9ed0;
+  animation: wishFly 5s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes wishFly {
+  0% {
+    transform: translate(-50%, 0) scale(.7);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+    transform: translate(-50%, -40px) scale(1);
+  }
+  100% {
+    transform: translate(-50%, -330px) scale(.85);
+    opacity: 0;
+  }
+}
+
+.shooting-star {
+  position: absolute;
+  z-index: 5;
+  top: 70px;
+  left: -100px;
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, white);
+  box-shadow: 0 0 12px white;
+  transform: rotate(-25deg);
+  animation: shootStar 1.2s ease-out forwards;
+}
+
+@keyframes shootStar {
+  to {
+    left: 110%;
+    top: 220px;
+    opacity: 0;
+  }
+}
+
+.wish-sparkle {
+  position: absolute;
+  z-index: 7;
+  color: #fff2b8;
+  pointer-events: none;
+  animation: sparkle 1.5s ease-out forwards;
+}
+
+@keyframes sparkle {
+  0% { opacity: 0; transform: scale(0); }
+  40% { opacity: 1; transform: scale(1.5); }
+  100% { opacity: 0; transform: scale(0); }
+}

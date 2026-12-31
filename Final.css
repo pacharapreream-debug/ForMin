@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Mali', sans-serif;
+  background: #211b32;
+  color: white;
+  overflow-x: hidden;
+}
+
+.finale-container {
+  min-height: 100vh;
+  min-height: 100svh;
+  background:
+    radial-gradient(circle at 50% 40%, #65435f, transparent 55%),
+    linear-gradient(145deg, #211b32, #3d2949, #251c38);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ending-content {
+  position: relative;
+  z-index: 3;
+  max-width: 550px;
+  animation: appear 2s ease forwards;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.big-heart {
+  font-size: 65px;
+  color: #ffb6d0;
+  animation: heartbeat 2s infinite;
+  text-shadow: 0 0 25px #ff8fb9;
+}
+
+@keyframes heartbeat {
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.small-title {
+  letter-spacing: 5px;
+  font-size: 11px;
+  color: #e8b5d0;
+  margin-top: 15px;
+}
+
+.ending-content h1 {
+  font-size: clamp(42px, 10vw, 65px);
+  margin-top: 15px;
+  color: #fff1f6;
+}
+
+.ending-content h2 {
+  font-size: clamp(18px, 5vw, 25px);
+  color: #f6b5d0;
+  font-weight: 400;
+}
+
+.line {
+  width: 75px;
+  height: 2px;
+  background: #eaa3c1;
+  margin: 25px auto;
+}
+
+.ending-message {
+  font-size: 15px;
+  line-height: 2.2;
+  color: #f4dce9;
+  margin: 18px 0;
+}
+
+.anniversary {
+  margin: 25px 0;
+  color: #f6b5d0;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.replay-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #e98ca8, #bc7199);
+  padding: 14px 25px;
+  border-radius: 40px;
+  margin-top: 10px;
+  box-shadow: 0 5px 25px #e98ca855;
+  transition: .3s;
+}
+
+.replay-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px #e98ca899;
+}
+
+.signature {
+  color: #c9a8c0;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+/* หัวใจลอย */
+
+.heart {
+  position: absolute;
+  bottom: -30px;
+  color: #ffb8d2;
+  animation: floatUp linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: .8;
+  }
+  100% {
+    transform: translateY(-110vh) rotate(40deg);
+    opacity: 0;
+  }
+}
+
+/* ดาว */
+
+.star {
+  position: absolute;
+  color: white;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; }
+  to {
+    opacity: 1;
+    text-shadow: 0 0 12px white;
+  }
+}
+
+@media (max-width: 480px) {
+  .ending-message {
+    font-size: 13px;
+  }
+
+  .replay-btn {
+    font-size: 13px;
+  }
+}

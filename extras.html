@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Universe 💗</title>
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>Our Little Universe ♡</h1>
+    <p>พื้นที่เล็ก ๆ สำหรับเพลงและคำอธิษฐานของเรา</p>
+    <a href="index.html" class="back-btn">← กลับหน้าหลัก</a>
+  </header>
+
+  <!-- เครื่องเล่นแผ่นเสียง -->
+  <section class="vinyl-section">
+    <h2>🎧 Our Favorite Songs</h2>
+    <p class="subtitle">เพลงที่ทำให้นึกถึงกัน</p>
+
+    <div class="record-area">
+      <div class="vinyl" id="vinyl">
+        <div class="vinyl-center">
+          <span>♡</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 id="song-title">Our Song 01</h3>
+    <p id="song-number">Track 01 / 02</p>
+
+    <div class="music-controls">
+      <button id="prev-btn">⏮</button>
+      <button id="play-btn" class="play-btn">▶</button>
+      <button id="next-btn">⏭</button>
+    </div>
+
+    <div class="progress-area">
+      <span id="current-time">0:00</span>
+      <input type="range" id="progress" value="0" min="0" max="100">
+      <span id="duration">0:00</span>
+    </div>
+
+    <audio id="audio"></audio>
+  </section>
+
+  <!-- ดาวตกอธิษฐาน -->
+  <section class="wish-section">
+    <h2>🌠 Make a Wish</h2>
+    <p class="subtitle">ลองเขียนคำอธิษฐานของเราดูสิ</p>
+
+    <div class="sky">
+  <div class="moon">☾</div>
+
+  <div id="star-container"></div>
+
+  <div class="wish-content">
+    <p>มีอะไรที่อยากอธิษฐานมั้ย?</p>
+
+    <textarea
+      id="wish-input"
+      placeholder="เขียนคำอธิษฐานของคุณ..."
+    ></textarea>
+
+    <button type="button" id="wish-btn" class="wish-btn">
+      ปล่อยดาวตก ✨
+    </button>
+
+    <p id="wish-result"></p>
+  </div>
+</div>
+
+<script src="extras.js"></script>
+  </section>
+
+  <footer>
+    Made with love ♡
+  </footer>
+
+  <header class="page-header">
+    <h1>Our Little Universe ♡</h1>
+    <p>พื้นที่เล็ก ๆ สำหรับเพลงและคำอธิษฐานของเรา</p>
+    <a href="Final.html" class="back-btn"> หน้าต่อไป</a>
+  </header>
+
+  <script src="extras.js"></script>
+</body>
+</html>

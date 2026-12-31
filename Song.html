@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Playlist ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music/our-song.mp3" loop></audio>
+<button class="music-btn" onclick="toggleMusic()">♫ เปิดเพลง</button>
+
+<main class="content-page">
+
+  <p class="tiny-note">songs that remind me of you ♡</p>
+  <h1>Our Playlist 🎵</h1>
+  <p class="subtitle">สองเพลงที่อยากมอบให้เธอ</p>
+
+  <section class="wish-card">
+
+    <div class="song">
+      <div class="song-icon">🎧</div>
+      <h3>Our Song 01</h3>
+      <p>เพลงโปรดเพลงที่หนึ่ง</p>
+      <audio controls preload="none">
+        <source src ="song/m1.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <hr>
+
+    <div class="song">
+      <div class="song-icon">💿</div>
+      <h3>Our Song 02</h3>
+      <p>เพลงโปรดเพลงที่สอง</p>
+      <audio controls preload="none">
+        <source src = "song/m2.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <p class="signature">
+      ทุกเพลงมีเธออยู่ในความหมาย ♡
+    </p>
+
+  </section>
+
+  <nav class="page-nav">
+    <a class="nav-link secondary" href="timeline.html">← Timeline</a>
+    <a class="nav-link" href="extras.html">หน้าต่อไป ♡</a>
+  </nav>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
